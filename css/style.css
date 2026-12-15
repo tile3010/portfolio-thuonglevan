@@ -380,7 +380,7 @@ body > header:not(.project-dashboard-header) .language-switch { margin-left:3px;
 }
 
 .card-performance {
-    top: 50%;
+    top: 40%;
     right: -65px;
     width: 150px;
     transform: translateY(-50%);
@@ -1793,4 +1793,29 @@ body > footer:not(.dashboard-footer) p {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
+}
+
+/* Hero result cards */
+.card-figure {
+    display: block;
+    margin: 10px 0 4px;
+    font-size: 34px;
+    color: var(--accent-light);
+}
+
+.rank-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 11px;
+}
+
+.rank-item span {
+    color: var(--text-secondary);
+}
+
+.card-source {
+    display: block;
+    margin: -10px 0 12px;
 }

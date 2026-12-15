@@ -59,6 +59,12 @@
         "Analyzed search performance and competitor strategies to identify organic growth opportunities.": "Phân tích hiệu suất tìm kiếm và chiến lược đối thủ để tìm cơ hội tăng trưởng tự nhiên.",
         "Applied Python, n8n and AI-powered tools to explore SEO research, data processing and workflow automation.": "Ứng dụng Python, n8n và công cụ AI trong nghiên cứu SEO, xử lý dữ liệu và tự động hóa quy trình.",
         "SEO Marketing Specialist": "Chuyên viên SEO Marketing",
+        "SEO Team Lead": "Trưởng nhóm SEO",
+        "Lead a 3-person SEO team.": "Quản lý team SEO 3 người.",
+        "In 6 months · TruckInsuranceHQ": "Trong 6 tháng · TruckInsuranceHQ",
+        "Australia · Semrush, Aug 2025": "Úc · Semrush, 08/2025",
+        "Sessions": "Phiên truy cập",
+        "Hop Phat Sort · H1 2024": "Hop Phat Sort · 6 tháng đầu 2024",
         "Executed end-to-end SEO strategies for commercial insurance websites targeting the Australian market.": "Triển khai chiến lược SEO toàn diện cho các website bảo hiểm thương mại hướng đến thị trường Úc.",
         "Increased organic traffic for TruckInsuranceHQ.com.au by 50% within 6 months and improved first-page keyword rankings by an average of 6 positions.": "Tăng 50% lưu lượng truy cập tự nhiên cho TruckInsuranceHQ.com.au trong 6 tháng và cải thiện thứ hạng từ khóa trang nhất trung bình 6 vị trí.",
         "Identified high-value keyword opportunities through search intent analysis and competitor research.": "Tìm cơ hội từ khóa giá trị cao qua phân tích ý định tìm kiếm và nghiên cứu đối thủ.",
@@ -1021,7 +1027,7 @@
         translatableAttributes.forEach((attribute) => {
             const selector = attribute === 'aria-label' ? '[aria-label]:not(.language-switch)' : `[${attribute}]`;
             document.querySelectorAll(selector).forEach((element) => {
-                const originalKey = `original${attribute[0].toUpperCase()}${attribute.slice(1)}`;
+                const originalKey = `original-${attribute}`.replace(/-(\w)/g, (_, letter) => letter.toUpperCase());
                 if (element.dataset[originalKey] === undefined) element.dataset[originalKey] = element.getAttribute(attribute);
                 const original = element.dataset[originalKey];
                 element.setAttribute(attribute, language === 'vi' ? (translations[normalize(original)] ?? original) : original);
