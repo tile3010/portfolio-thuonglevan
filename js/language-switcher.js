@@ -1,5 +1,14 @@
 (() => {
     const translations = {
+        "AT A GLANCE": "TÓM TẮT NHANH",
+        "Problem": "Vấn đề",
+        "What I did": "Việc đã làm",
+        "Status": "Trạng thái",
+        "Also built": "Đã xây dựng thêm",
+        "The m.foxscore.com and foxscore.com domain merge left 827 pages not indexed (6 indexed on 9 Nov 2026).": "Việc gộp domain m.foxscore.com và foxscore.com khiến 827 trang chưa được index (6 trang đã index vào ngày 9/11/2026).",
+        "Traced the causes to redirects, canonicals, SSR output and internal 404s, and wrote a two-week fix and re-index plan with the developers.": "Truy ra nguyên nhân nằm ở redirect, canonical, đầu ra SSR và lỗi 404 nội bộ, rồi cùng đội phát triển lập kế hoạch sửa lỗi và index lại trong hai tuần.",
+        "Recovery in progress. Current clicks come mostly from brand searches, and the 30,000 monthly clicks goal is a target, not a result.": "Đang trong quá trình khôi phục. Lượt click hiện tại chủ yếu đến từ tìm kiếm thương hiệu, và mục tiêu 30.000 click mỗi tháng là mục tiêu, chưa phải kết quả.",
+        "An AI SEO workflow (about 101 working hours saved per month) and a TikTok video tool (18 videos produced so far).": "Quy trình SEO bằng AI (tiết kiệm khoảng 101 giờ công mỗi tháng) và công cụ video TikTok (đã sản xuất 18 video).",
         "About": "Giới thiệu",
         "Experience": "Kinh nghiệm",
         "Projects": "Dự án",

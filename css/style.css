@@ -8,7 +8,7 @@
     --bg-secondary: #111722;
     --bg-card: #171e2b;
     --text-primary: #f8fafc;
-    --text-secondary: #a1aab8;
+    --text-secondary: #b6bfcd;
     --accent: #3b82f6;
     --accent-light: #60a5fa;
     --accent-hover: #2563eb;
@@ -506,6 +506,7 @@ body > header:not(.project-dashboard-header) .language-switch { margin-left:3px;
 .experience-list {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 22px;
     margin-top: 40px;
 }
@@ -581,8 +582,8 @@ body > header:not(.project-dashboard-header) .language-switch { margin-left:3px;
 .experience-item li {
     margin-bottom: 8px;
     color: var(--text-secondary);
-    font-size: 12px;
-    line-height: 1.8;
+    font-size: 13px;
+    line-height: 1.7;
 }
 
 .experience-item li::marker {
@@ -2182,13 +2183,71 @@ body > footer:not(.dashboard-footer) p {
 .foxscore-kpi-context {
     max-width: 860px;
     margin: 14px 0 0;
-    padding: 14px 18px;
-    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    border-left: 3px solid #f59e0b;
     border-radius: 0 10px 10px 0;
-    background: var(--bg-card);
-    font-size: 13px;
+    background: rgba(245, 158, 11, 0.08);
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.7;
 }
 
 .foxscore-kpi-context strong {
+    color: #fbbf24;
+}
+
+/* FOX SCORE at-a-glance summary */
+.foxscore-glance {
+    margin-top: 22px;
+    padding: 22px 24px;
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-md);
+    background: var(--bg-card);
+}
+
+.foxscore-glance > span {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--accent-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.foxscore-glance dl {
+    display: grid;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 10px 18px;
+    margin: 0;
+}
+
+.foxscore-glance dt {
     color: var(--text-primary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+}
+
+.foxscore-glance dd {
+    margin: 0;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+    .foxscore-glance dl { grid-template-columns: 1fr; gap: 2px; }
+    .foxscore-glance dd { margin-bottom: 10px; }
+}
+
+/* Keep the FOX SCORE nav on one scrollable row on phones */
+@media (max-width: 768px) {
+    .foxscore-dashboard .project-dashboard-header .dashboard-nav {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 20px;
+    }
+    .foxscore-dashboard .project-dashboard-header .dashboard-nav a { white-space: nowrap; }
 }
