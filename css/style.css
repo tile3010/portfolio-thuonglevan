@@ -1819,3 +1819,93 @@ body > footer:not(.dashboard-footer) p {
     display: block;
     margin: -10px 0 12px;
 }
+
+/* FOX SCORE · Nuxt indexing, outputs and re-index roadmap */
+.foxscore-section-intro {
+    max-width: 760px;
+    margin: -8px 0 22px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.foxscore-code-compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.foxscore-code-compare figure {
+    min-width: 0;
+    margin: 0;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: var(--bg-secondary);
+}
+
+.foxscore-code-compare figure:last-child {
+    border-color: rgba(93, 162, 255, 0.35);
+}
+
+.foxscore-code-compare figcaption {
+    margin-bottom: 12px;
+    color: var(--accent-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.foxscore-code-compare pre {
+    margin: 0;
+    overflow-x: auto;
+    color: var(--text-primary);
+    font: 12px/1.7 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    white-space: pre;
+}
+
+.foxscore-subheading {
+    margin-top: 40px;
+}
+
+.foxscore-three-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.foxscore-gates {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.foxscore-gates li {
+    padding: 16px 20px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    background: var(--bg-card);
+    color: var(--text-primary);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.foxscore-gates li span {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--accent-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+@media (max-width: 900px) {
+    .foxscore-code-compare,
+    .foxscore-three-grid,
+    .foxscore-gates {
+        grid-template-columns: 1fr;
+    }
+}
