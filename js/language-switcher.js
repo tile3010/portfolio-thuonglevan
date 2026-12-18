@@ -9,6 +9,15 @@
         "Overview": "Tổng quan",
         "Performance": "Hiệu suất",
         "Technical SEO": "SEO kỹ thuật",
+        "AI Automation": "Tự động hóa AI",
+        "AI Video & TikTok Automation": "Tự động hóa video AI & TikTok",
+        "SELECTED PROJECT": "DỰ ÁN TIÊU BIỂU",
+        "THE WORKFLOW": "QUY TRÌNH",
+        "From sports idea to scheduled video": "Từ ý tưởng thể thao đến video được lên lịch",
+        "Built an internal web tool that turns a sports idea into a short video with an AI-generated script, images and voice-over, then schedules TikTok publishing with captions and hashtags.": "Xây dựng công cụ web nội bộ biến ý tưởng thể thao thành video ngắn với kịch bản, hình ảnh và giọng đọc do AI tạo, sau đó lên lịch đăng TikTok kèm caption và hashtag.",
+        "PERFORMANCE FEEDBACK": "PHẢN HỒI TỪ HIỆU SUẤT",
+        "Use results to guide the next idea": "Dùng kết quả để định hướng ý tưởng tiếp theo",
+        "The tool suggests daily content ideas from performance data, helping the team plan the next video from what the audience responds to.": "Công cụ đề xuất ý tưởng nội dung hằng ngày dựa trên dữ liệu hiệu suất, giúp đội nhóm lên kế hoạch video tiếp theo dựa trên phản hồi của khán giả.",
         "Evidence": "Minh chứng",
         "Technical evidence": "Minh chứng kỹ thuật",
         "Case Study": "Nghiên cứu tình huống",
@@ -19,12 +28,15 @@
         "Business lines": "Lĩnh vực kinh doanh",
         "Website & SEO": "Website & SEO",
         "Events": "Sự kiện",
-        "SEO & DIGITAL MARKETING SPECIALIST": "CHUYÊN VIÊN SEO & TIẾP THỊ SỐ",
-        "Driving Organic Growth Through": "Thúc đẩy tăng trưởng tự nhiên bằng",
-        "SEO & Data.": "SEO & dữ liệu.",
-        "I specialize in SEO strategy, technical website optimization, international SEO, data analytics and AI-powered automation. Turning search data into measurable business growth.": "Tôi tập trung vào chiến lược SEO, tối ưu kỹ thuật website, SEO quốc tế, phân tích dữ liệu và tự động hóa bằng AI. Tôi biến dữ liệu tìm kiếm thành tăng trưởng kinh doanh có thể đo lường.",
+        "SEO Team Leadership, Technical Recovery & AI Content Automation": "Lãnh đạo đội SEO, khôi phục kỹ thuật & tự động hóa nội dung bằng AI",
+        "SEO Team Lead · Technical & International SEO": "Trưởng nhóm SEO · SEO kỹ thuật & quốc tế",
+        "SEO TEAM LEAD · TECHNICAL & INTERNATIONAL SEO": "TRƯỞNG NHÓM SEO · SEO KỸ THUẬT & QUỐC TẾ",
+        "Leading SEO Growth Through": "Dẫn dắt tăng trưởng SEO bằng",
+        "Data & Automation.": "dữ liệu & tự động hóa.",
+        "SEO Team Lead with 4+ years in digital marketing, specializing in technical and international SEO, data analytics and AI-powered automation. Leading a 3-person team and building workflows that turn search data into growth.": "Trưởng nhóm SEO với hơn 4 năm kinh nghiệm Digital Marketing, chuyên về SEO kỹ thuật và quốc tế, phân tích dữ liệu và tự động hóa bằng AI. Dẫn dắt nhóm 3 người và xây dựng quy trình biến dữ liệu tìm kiếm thành tăng trưởng.",
         "Explore My Projects": "Khám phá dự án",
         "Contact Me": "Liên hệ với tôi",
+        "Download CV": "Tải CV",
         "Organic Traffic": "Lưu lượng truy cập tự nhiên",
         "Growth Overview": "Tổng quan tăng trưởng",
         "Illustrative data": "Dữ liệu minh họa",
@@ -39,17 +51,17 @@
         "GET TO KNOW ME": "GIỚI THIỆU",
         "Turning Search Data Into": "Biến dữ liệu tìm kiếm thành",
         "Business Growth.": "tăng trưởng kinh doanh.",
-        "I am an SEO & Digital Marketing Specialist with experience working across international and local markets.": "Tôi là chuyên viên SEO và Digital Marketing, có kinh nghiệm làm việc với thị trường trong nước và quốc tế.",
-        "My professional journey started with digital marketing, content development and website management. Over time, I developed a deeper focus on SEO strategy, technical optimization and organic growth.": "Tôi bắt đầu sự nghiệp với Digital Marketing, phát triển nội dung và quản lý website. Qua thời gian, tôi tập trung sâu hơn vào chiến lược SEO, tối ưu kỹ thuật và tăng trưởng tự nhiên.",
-        "I enjoy understanding how websites work, identifying technical issues, analyzing search performance and building strategies that connect SEO activities with business goals.": "Tôi yêu thích tìm hiểu cách website vận hành, phát hiện vấn đề kỹ thuật, phân tích hiệu suất tìm kiếm và xây dựng chiến lược gắn hoạt động SEO với mục tiêu kinh doanh.",
-        "Currently, I am also exploring Python, n8n and AI-powered automation to improve marketing workflows and data analysis.": "Hiện tại, tôi cũng tìm hiểu Python, n8n và tự động hóa bằng AI để cải thiện quy trình marketing và phân tích dữ liệu.",
+        "I am an SEO Team Lead with 4+ years in digital marketing, working across international and local markets. At FOX SCORE, I lead a 3-person team and own SEO planning, technical investigations and automation projects.": "Tôi là Trưởng nhóm SEO với hơn 4 năm kinh nghiệm Digital Marketing, làm việc tại thị trường quốc tế và trong nước. Ở FOX SCORE, tôi dẫn dắt nhóm 3 người và phụ trách kế hoạch SEO, điều tra kỹ thuật và các dự án tự động hóa.",
+        "My work spans technical SEO, JavaScript rendering, site migrations, international SEO and organic growth. I combine search data, Python, n8n and AI-assisted workflows to improve how teams research, report and publish.": "Công việc của tôi bao gồm SEO kỹ thuật, JavaScript rendering, migration website, SEO quốc tế và tăng trưởng tự nhiên. Tôi kết hợp dữ liệu tìm kiếm, Python, n8n và quy trình có AI hỗ trợ để cải thiện hoạt động nghiên cứu, báo cáo và xuất bản của đội nhóm.",
+        "Recent results include 50% organic traffic growth in six months for TruckInsuranceHQ and 237% more organic sessions for Hop Phat Sort in H1 2024 versus H2 2023.": "Kết quả tiêu biểu gồm tăng 50% lưu lượng truy cập tự nhiên trong 6 tháng cho TruckInsuranceHQ và tăng 237% phiên truy cập tự nhiên cho Hop Phat Sort trong nửa đầu năm 2024 so với nửa cuối năm 2023.",
+        "At FOX SCORE, I also built an internal tool that turns sports ideas into AI-assisted videos and schedules TikTok publishing with performance-informed ideas.": "Tại FOX SCORE, tôi còn xây dựng công cụ nội bộ biến ý tưởng thể thao thành video có AI hỗ trợ và lên lịch đăng TikTok, đồng thời đề xuất ý tưởng dựa trên dữ liệu hiệu suất.",
         "Website audits, crawling, indexing, rendering, canonicalization and technical optimization.": "Kiểm toán website, crawling, lập chỉ mục, rendering, canonical và tối ưu kỹ thuật.",
         "SEO strategy, keyword research and content optimization for international markets.": "Chiến lược SEO, nghiên cứu từ khóa và tối ưu nội dung cho thị trường quốc tế.",
         "Using GSC, GA4 and Semrush to evaluate organic performance and identify growth opportunities.": "Sử dụng GSC, GA4 và Semrush để đánh giá hiệu suất tự nhiên và tìm cơ hội tăng trưởng.",
-        "Exploring Python, n8n and AI tools to automate repetitive marketing and SEO workflows.": "Tìm hiểu Python, n8n và công cụ AI để tự động hóa các quy trình marketing và SEO lặp lại.",
+        "Building Python, n8n and AI-assisted workflows for SEO reporting and short-form video automation.": "Xây dựng quy trình Python, n8n và AI hỗ trợ cho báo cáo SEO và tự động hóa video ngắn.",
         "CAREER JOURNEY": "HÀNH TRÌNH NGHỀ NGHIỆP",
         "Professional Experience": "Kinh nghiệm làm việc",
-        "4+ years of experience in SEO and Digital Marketing, with a focus on international SEO, technical optimization, organic growth and data-driven marketing.": "Hơn 4 năm kinh nghiệm SEO và Digital Marketing, tập trung vào SEO quốc tế, tối ưu kỹ thuật, tăng trưởng tự nhiên và marketing dựa trên dữ liệu.",
+        "SEO Team Lead with 4+ years in digital marketing, focused on technical and international SEO. Currently leading a 3-person team at FOX SCORE and building AI-assisted marketing workflows.": "Trưởng nhóm SEO với hơn 4 năm kinh nghiệm Digital Marketing, tập trung vào SEO kỹ thuật và quốc tế. Hiện dẫn dắt nhóm 3 người tại FOX SCORE và xây dựng quy trình marketing có AI hỗ trợ.",
         "SEO Specialist": "Chuyên viên SEO",
         "Sports Information Platform": "Nền tảng thông tin thể thao",
         "Analyzed website architecture and identified technical SEO issues affecting organic visibility and search engine indexing.": "Phân tích kiến trúc website và xác định vấn đề SEO kỹ thuật ảnh hưởng đến khả năng hiển thị tự nhiên và lập chỉ mục.",
@@ -61,6 +73,12 @@
         "SEO Marketing Specialist": "Chuyên viên SEO Marketing",
         "SEO Team Lead": "Trưởng nhóm SEO",
         "Lead a 3-person SEO team.": "Quản lý team SEO 3 người.",
+        "Team Leadership · Technical SEO": "Lãnh đạo đội nhóm · SEO kỹ thuật",
+        "Lead a 3-person SEO team, setting SEO priorities and coordinating technical recovery.": "Dẫn dắt nhóm SEO 3 người, xác định ưu tiên SEO và điều phối quá trình khắc phục kỹ thuật.",
+        "Lead technical SEO recovery after the m.foxscore.com and foxscore.com domain merge, diagnosing redirects, canonicals, SSR output and internal 404s behind 827 non-indexed pages.": "Dẫn dắt khôi phục SEO kỹ thuật sau khi hợp nhất tên miền m.foxscore.com và foxscore.com, chẩn đoán redirect, canonical, SSR output và liên kết nội bộ lỗi 404 liên quan đến 827 trang chưa được lập chỉ mục.",
+        "Own SEO planning, keyword strategy and competitor benchmarking toward a target of 30,000 monthly organic clicks.": "Phụ trách kế hoạch SEO, chiến lược từ khóa và phân tích đối thủ, hướng tới mục tiêu 30.000 lượt nhấp tự nhiên mỗi tháng.",
+        "Build Python, n8n and AI workflows for keyword research, data processing and SEO reporting.": "Xây dựng quy trình Python, n8n và AI cho nghiên cứu từ khóa, xử lý dữ liệu và báo cáo SEO.",
+        "Built an internal web tool that turns sports ideas into AI-assisted videos and schedules TikTok publishing with captions, hashtags and performance-informed ideas.": "Xây dựng công cụ web nội bộ biến ý tưởng thể thao thành video có AI hỗ trợ và lên lịch đăng TikTok kèm caption, hashtag cùng các ý tưởng dựa trên dữ liệu hiệu suất.",
         "In 6 months · TruckInsuranceHQ": "Trong 6 tháng · TruckInsuranceHQ",
         "Australia · Semrush, Aug 2025": "Úc · Semrush, 08/2025",
         "Sessions": "Phiên truy cập",
@@ -106,6 +124,17 @@
         "Featured Projects": "Dự án nổi bật",
         "Selected SEO and Digital Marketing projects across different industries and international markets.": "Các dự án SEO và Digital Marketing tiêu biểu thuộc nhiều ngành và thị trường quốc tế.",
         "CURRENT PROJECT": "DỰ ÁN HIỆN TẠI",
+        "Leading a 3-person SEO team through a technical recovery after a domain merge, while building an AI-assisted TikTok video workflow.": "Dẫn dắt nhóm SEO 3 người khắc phục vấn đề kỹ thuật sau khi hợp nhất tên miền, đồng thời xây dựng quy trình video TikTok có AI hỗ trợ.",
+        "AI Video Automation": "Tự động hóa video bằng AI",
+        "Focus: Technical recovery, JavaScript SEO, indexing, keyword strategy and AI video automation.": "Trọng tâm: khôi phục kỹ thuật, JavaScript SEO, lập chỉ mục, chiến lược từ khóa và tự động hóa video bằng AI.",
+        "JavaScript SEO (SSR, Nuxt)": "JavaScript SEO (SSR, Nuxt)",
+        "Website Migrations": "Migration website",
+        "Internal Linking & Schema": "Liên kết nội bộ & schema",
+        "WordPress & Elementor": "WordPress & Elementor",
+        "Paid Social & Search Ads": "Quảng cáo mạng xã hội & tìm kiếm",
+        "App Store Optimization": "Tối ưu hóa cửa hàng ứng dụng",
+        "KPI Reporting & Event Planning": "Báo cáo KPI & lập kế hoạch sự kiện",
+        "Vietnamese (native) · English (conversational)": "Tiếng Việt (bản ngữ) · Tiếng Anh (giao tiếp)",
         "2026 – Present": "2026 – Hiện tại",
         "Investigating index loss after the m.foxscore.com and foxscore.com merge, including redirect, canonical, SSR and internal 404 issues.": "Điều tra tình trạng mất index sau khi gộp m.foxscore.com và foxscore.com, gồm vấn đề redirect, canonical, SSR và liên kết nội bộ 404.",
         "JavaScript SEO": "SEO JavaScript",
@@ -1136,8 +1165,8 @@
         });
 
         const titles = {
-            'index.html': ['Thuong Le Van | SEO & Digital Marketing Portfolio', 'Thuong Le Van | Hồ sơ SEO & Digital Marketing'],
-            'foxscore.html': ['FOX SCORE | SEO Case Study', 'FOX SCORE | Nghiên cứu tình huống SEO'],
+            'index.html': ['Thuong Le Van | SEO Team Lead Portfolio', 'Thuong Le Van | Hồ sơ Trưởng nhóm SEO'],
+            'foxscore.html': ['FOX SCORE | SEO & AI Automation Case Study', 'FOX SCORE | Case study SEO & Tự động hóa AI'],
             'insurance-hq.html': ['Insurance HQ | SEO Case Study — Thuong Le Van', 'Insurance HQ | Nghiên cứu tình huống SEO — Thuong Le Van'],
             'dtcgroup.html': ['DTCGroup & Hop Phat Sort | Digital Marketing Case Study — Thuong Le Van', 'DTCGroup & Hop Phat Sort | Nghiên cứu tình huống Digital Marketing — Thuong Le Van'],
             'freelance-seo.html': ['Wingolf Website Rebuild | Thuong Le Van', 'Xây dựng lại website Wingolf | Thuong Le Van'],
@@ -1147,8 +1176,8 @@
         if (titlePair) document.title = titlePair[language === 'vi' ? 1 : 0];
 
         const descriptions = {
-            'index.html': ['SEO & Digital Marketing portfolio of Thuong Le Van, featuring international SEO, technical optimization, website management and selected case studies.', 'Hồ sơ SEO & Digital Marketing của Thuong Le Van, giới thiệu kinh nghiệm SEO quốc tế, tối ưu kỹ thuật, quản lý website và các dự án tiêu biểu.'],
-            'foxscore.html': ['FOX SCORE SEO case study by Thuong Le Van, covering technical SEO, website migration, JavaScript rendering, performance monitoring and organic growth priorities.', 'Case study SEO FOX SCORE của Thuong Le Van, gồm SEO kỹ thuật, migration website, JavaScript rendering, theo dõi hiệu suất và các ưu tiên tăng trưởng tự nhiên.'],
+            'index.html': ['SEO Team Lead Thuong Le Van, focused on technical and international SEO, data analytics, AI automation and measurable organic growth.', 'Trưởng nhóm SEO Thuong Le Van, tập trung vào SEO kỹ thuật và quốc tế, phân tích dữ liệu, tự động hóa AI và tăng trưởng tự nhiên có thể đo lường.'],
+            'foxscore.html': ['FOX SCORE case study by Thuong Le Van, covering SEO team leadership, technical recovery, JavaScript SEO and AI video automation.', 'Case study FOX SCORE của Thuong Le Van, gồm lãnh đạo đội SEO, khôi phục kỹ thuật, JavaScript SEO và tự động hóa video bằng AI.'],
             'insurance-hq.html': ['Insurance HQ international SEO case study covering TruckInsuranceHQ and GymInsuranceHQ in the Australian market.', 'Case study SEO quốc tế cho Insurance HQ, gồm TruckInsuranceHQ và GymInsuranceHQ tại thị trường Úc.'],
             'dtcgroup.html': ['Digital marketing case study across DTCGroup and Hop Phat Sort: website planning, SEO architecture, organic search growth and event planning.', 'Case study Digital Marketing tại DTCGroup và Hop Phat Sort: lập kế hoạch website, kiến trúc SEO, tăng trưởng tìm kiếm tự nhiên và tổ chức sự kiện.'],
             'freelance-seo.html': ['Wingolf website rebuild case study: legacy SEO and UX diagnosis, issue reporting, silo planning, and UI/UX and development coordination.', 'Case study xây dựng lại website Wingolf: chẩn đoán SEO và UX cũ, báo cáo lỗi, lập kế hoạch silo và phối hợp UI/UX cùng đội phát triển.'],
@@ -1157,6 +1186,10 @@
         const descriptionPair = descriptions[location.pathname.split('/').pop() || 'index.html'];
         const descriptionTag = document.querySelector('meta[name="description"]');
         if (descriptionPair && descriptionTag) descriptionTag.content = descriptionPair[language === 'vi' ? 1 : 0];
+        const ogDescriptionTag = document.querySelector('meta[property="og:description"]');
+        if (descriptionPair && ogDescriptionTag) ogDescriptionTag.content = descriptionPair[language === 'vi' ? 1 : 0];
+        const ogTitleTag = document.querySelector('meta[property="og:title"]');
+        if (titlePair && ogTitleTag) ogTitleTag.content = titlePair[language === 'vi' ? 1 : 0];
         document.dispatchEvent(new CustomEvent('portfolio:languagechange', { detail: { language } }));
     };
 
