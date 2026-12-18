@@ -387,49 +387,23 @@
                     </span>
                 </div>
 
-                <p class="foxscore-section-intro">Google reads the server HTML first and renders JavaScript later, sometimes days later. On foxscore.com, much of what matters only appears after JavaScript runs.</p>
+                <div class="foxscore-split">
+                    <div>
+                        <p class="foxscore-section-intro">Google reads the server HTML first and renders JavaScript later, sometimes days later. On foxscore.com, much of what matters only appears after JavaScript runs.</p>
+                        <ul class="foxscore-points">
+                            <li><strong>Content and links need JavaScript.</strong> The fixtures page sent 175 loading skeletons and no match links, and news pages printed “Article does not exist”.</li>
+                            <li><strong>Hydration rewrites SEO signals.</strong> A saved language could change html lang, the title and the canonical after load.</li>
+                            <li><strong>Old build files disappear.</strong> JavaScript took 56% of Googlebot crawl requests and 201 of 377 crawl 404s were old /_nuxt/ chunks.</li>
+                            <li><strong>Any URL returns 200.</strong> Invented slugs created soft 404s.</li>
+                        </ul>
+                    </div>
 
-                <div class="dashboard-technical-grid">
-                    <article class="technical-card">
-                        <span class="technical-number">01 / CLIENT-ONLY DATA</span>
-                        <h3>Content and Links Appear Only After JavaScript</h3>
-                        <p>The fixtures page sent loading skeletons and zero match links, match rows used click handlers instead of real links, and news pages server-rendered “Article does not exist”.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">02 / HYDRATION</span>
-                        <h3>Hydration Rewrites SEO Signals</h3>
-                        <p>A saved language could override the URL during hydration and change html lang, the title and the canonical. Hydration mismatches also made the match H1 unreliable.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">03 / BUILD ASSETS</span>
-                        <h3>Old /_nuxt/ Files Deleted on Every Deploy</h3>
-                        <p>JavaScript took 56% of Googlebot crawl requests, and 201 of 377 crawl 404s were old /_nuxt/ chunks, so cached HTML could render blank.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">04 / ROUTING</span>
-                        <h3>Any URL Returns 200</h3>
-                        <p>Invented slugs and IDs returned 200 with a self-referencing canonical, creating soft 404s, while real missing pages used a meta refresh.</p>
-                    </article>
-                </div>
-
-                <div class="foxscore-code-compare">
-                    <figure>
-                        <figcaption>Before · server HTML of the basketball fixtures page</figcaption>
-                        <pre data-no-translate><code>&lt;div class="skeleton"&gt;&lt;/div&gt; × 175
-&lt;div class="match-row" @click="go(id)"&gt;
-  Knicks vs Heat
-&lt;/div&gt;</code></pre>
-                    </figure>
-                    <figure>
-                        <figcaption>Planned fix · server-rendered NuxtLink</figcaption>
-                        <pre data-no-translate><code>&lt;h1&gt;Lịch thi đấu bóng rổ hôm nay&lt;/h1&gt;
-&lt;a href="/bong-ro/new-york-knicks-vs-miami-heat/…"&gt;
-  07:30 · New York Knicks vs Miami Heat
-&lt;/a&gt;</code></pre>
-                    </figure>
+                    <button type="button" class="foxscore-figure-trigger" data-lightbox data-src="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-vi="../assets/images/foxscore-nuxt-crawl-flow-vi.svg">
+                        <img src="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-en="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-vi="../assets/images/foxscore-nuxt-crawl-flow-vi.svg" alt="">
+                        <span class="foxscore-zoom-hint">Click to enlarge</span>
+                        <span class="foxscore-trigger-title" hidden>How Googlebot sees the Nuxt site</span>
+                        <span class="foxscore-trigger-text" hidden>Diagram of what Googlebot receives from the server, what it renders later, and where old /_nuxt/ files cause blank pages.</span>
+                    </button>
                 </div>
 
             </section>
@@ -440,105 +414,88 @@
 
                 <div class="dashboard-section-heading">
                     <div>
-                        <span class="dashboard-label">
-                            PROJECT EVIDENCE
-                        </span>
-                        <h2>Performance, Audit & Automation</h2>
+                        <span class="dashboard-label">PROJECT EVIDENCE</span>
+                        <h2>Evidence, Diagrams & Files</h2>
                     </div>
+
+                    <span class="dashboard-source">
+                        Click any item to open it
+                    </span>
                 </div>
 
-                <div class="dashboard-evidence-grid">
+                <div class="foxscore-filters" role="group" aria-label="Filter evidence">
+                    <button type="button" class="is-active" data-filter="all">All</button>
+                    <button type="button" data-filter="data">Search data</button>
+                    <button type="button" data-filter="diagram">Diagrams</button>
+                    <button type="button" data-filter="file">Files</button>
+                </div>
 
-                    <article class="evidence-card">
-                        <img
-                            class="evidence-screenshot"
-                            src="../assets/images/foxscore-indexing-report.png"
-                            alt="Google Search Console Page Indexing report showing indexed and not indexed pages."
-                            loading="lazy">
-                        <h3>Google Search Console · Page Indexing</h3>
-                        <p>Report last updated 9 Nov 2026.</p>
-                    </article>
+                <div class="foxscore-gallery">
 
-                    <article class="evidence-card">
-                        <img
-                            class="evidence-screenshot"
-                            src="../assets/images/foxscore-screaming-frog-blocked-resources.png"
-                            alt="Screaming Frog JavaScript report filtered to pages with blocked resources."
-                            loading="lazy">
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="data" data-src="../assets/images/foxscore-indexing-report.png">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-indexing-report.png" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Search data</span>
+                        <h3>Search Console · Page Indexing</h3>
+                        <p>6 indexed and 827 not indexed pages. Report last updated 9 Nov 2026.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="data" data-src="../assets/images/foxscore-performance-analysis.png">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-performance-analysis.png" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Search data</span>
+                        <h3>Search Console · Performance</h3>
+                        <p>Clicks and impressions over a custom date range in 2026.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="data" data-src="../assets/images/foxscore-screaming-frog-blocked-resources.png">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-screaming-frog-blocked-resources.png" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Search data</span>
                         <h3>Screaming Frog · Blocked Resources</h3>
                         <p>Crawl paused at 62.5% in this screenshot; this is a partial crawl snapshot.</p>
-                    </article>
+                    </button>
 
-                    <article class="evidence-card">
-                        <img
-                            class="evidence-screenshot"
-                            src="../assets/images/foxscore-competitor-benchmarking.png"
-                            alt="Competitor analysis comparing FoxScore with Flashscore and other sports websites."
-                            loading="lazy">
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="data" data-src="../assets/images/foxscore-competitor-benchmarking.png">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-competitor-benchmarking.png" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Search data</span>
                         <h3>Competitor Benchmarking</h3>
                         <p>Comparison of organic traffic, keyword coverage, citations and mentions.</p>
-                    </article>
+                    </button>
 
-                    <a
-                        class="evidence-card automation-pdf-card"
-                        href="../output/pdf/foxscore-seo-automation-process.pdf"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        data-pdf-dialog-trigger
-                        aria-haspopup="dialog"
-                        aria-controls="automationPdfDialog">
-                        <img
-                            class="evidence-screenshot"
-                            src="../assets/images/foxscore-seo-automation-cover.png"
-                            alt="SEO Automation Process presentation cover."
-                            loading="lazy">
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="diagram" data-src="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-vi="../assets/images/foxscore-nuxt-crawl-flow-vi.svg">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-en="../assets/images/foxscore-nuxt-crawl-flow-en.svg" data-src-vi="../assets/images/foxscore-nuxt-crawl-flow-vi.svg" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Diagram</span>
+                        <h3>How Googlebot Sees the Nuxt Site</h3>
+                        <p>Server HTML, render queue and deleted /_nuxt/ files, step by step.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="diagram" data-src="../assets/images/foxscore-audit-results-en.svg" data-src-vi="../assets/images/foxscore-audit-results-vi.svg">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-audit-results-en.svg" data-src-en="../assets/images/foxscore-audit-results-en.svg" data-src-vi="../assets/images/foxscore-audit-results-vi.svg" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Diagram</span>
+                        <h3>Audit Results</h3>
+                        <p>The daily 22-check report and the 30-task developer acceptance test.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="diagram" data-src="../assets/images/foxscore-seo-workflow-en.svg" data-src-vi="../assets/images/foxscore-seo-workflow-vi.svg">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-seo-workflow-en.svg" data-src-en="../assets/images/foxscore-seo-workflow-en.svg" data-src-vi="../assets/images/foxscore-seo-workflow-vi.svg" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Diagram</span>
+                        <h3>SEO Monitoring Workflow</h3>
+                        <p>From the daily crawl report to tickets, release and verification.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="diagram" data-src="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-vi="../assets/images/foxscore-reindex-roadmap-vi.svg">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-en="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-vi="../assets/images/foxscore-reindex-roadmap-vi.svg" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">Diagram</span>
+                        <h3>Re-index Roadmap</h3>
+                        <p>Dev sprint, SEO work, backlog and decision gates, Dec 2026 to Mar 2027.</p>
+                    </button>
+
+                    <button type="button" class="foxscore-thumb" data-lightbox data-type="file" data-pdf="../output/pdf/foxscore-seo-automation-process.pdf" data-src="../assets/images/foxscore-seo-automation-cover.png">
+                        <span class="foxscore-thumb-img"><img src="../assets/images/foxscore-seo-automation-cover.png" alt="" loading="lazy"></span>
+                        <span class="foxscore-thumb-tag">PDF</span>
                         <h3>SEO Automation Process</h3>
-                        <p>Research and outline, AI-assisted drafting, human review and publishing. Click to view the full presentation.</p>
-                    </a>
+                        <p>Research and outline, AI-assisted drafting, human review and publishing.</p>
+                    </button>
 
                 </div>
-
-                <div class="dashboard-section-heading foxscore-subheading">
-                    <div>
-                        <span class="dashboard-label">OUTPUTS</span>
-                        <h2>What I Built for the Team</h2>
-                    </div>
-                </div>
-
-                <div class="dashboard-technical-grid foxscore-three-grid">
-                    <article class="technical-card">
-                        <span class="technical-number">01 / MONITORING</span>
-                        <h3>Daily Technical SEO Dashboard</h3>
-                        <p>Tracks 22 checks from a daily crawl report and flags new issues, regressions and P0 items getting worse, with Search Console and PageSpeed verification.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">02 / ACCEPTANCE</span>
-                        <h3>Dev Fix Acceptance Report</h3>
-                        <p>Re-tested 30 SEO tasks on production: 8 passed, 6 partly fixed, 8 failed. Turned the gaps into 12 tickets, each with expected HTML and a curl check.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">03 / PLANNING</span>
-                        <h3>Re-index Plan in Excel</h3>
-                        <p>Groups issues by root cause into hotfix or release work, with a weekly Gantt chart and decision gates the IT team can follow.</p>
-                    </article>
-                </div>
-
-                <dialog class="pdf-viewer-dialog" id="automationPdfDialog" aria-labelledby="automationPdfTitle">
-                    <div class="pdf-viewer-header">
-                        <h2 id="automationPdfTitle">SEO Automation Process</h2>
-                        <div class="pdf-viewer-actions">
-                            <a href="../output/pdf/foxscore-seo-automation-process.pdf" target="_blank" rel="noopener noreferrer">Open PDF in new tab</a>
-                            <a href="../output/pdf/foxscore-seo-automation-process.pdf" download>Download PDF</a>
-                            <button type="button" data-close-pdf-dialog aria-label="Close PDF preview">Close</button>
-                        </div>
-                    </div>
-                    <iframe
-                        src="../output/pdf/foxscore-seo-automation-process.pdf"
-                        title="SEO Automation Process PDF"
-                        loading="lazy"></iframe>
-                </dialog>
 
             </section>
 
@@ -618,41 +575,25 @@
                     </span>
                 </div>
 
-                <p class="foxscore-section-intro">With only two weeks of developer time, the sprint takes only fixes that block crawling or indexing. SEO and editorial work runs alongside, and the rest goes to the backlog.</p>
+                <div class="foxscore-split foxscore-split-reverse">
+                    <button type="button" class="foxscore-figure-trigger" data-lightbox data-src="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-vi="../assets/images/foxscore-reindex-roadmap-vi.svg">
+                        <img src="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-en="../assets/images/foxscore-reindex-roadmap-en.svg" data-src-vi="../assets/images/foxscore-reindex-roadmap-vi.svg" alt="">
+                        <span class="foxscore-zoom-hint">Click to enlarge</span>
+                        <span class="foxscore-trigger-title" hidden>Re-index Roadmap</span>
+                        <span class="foxscore-trigger-text" hidden>Gantt chart of the dev sprint, SEO and editorial work, the dev backlog and the three decision gates.</span>
+                    </button>
 
-                <div class="dashboard-technical-grid">
-                    <article class="technical-card">
-                        <span class="technical-number">12–20 DEC · SPRINT WEEK 1</span>
-                        <h3>Unblock Crawling</h3>
-                        <p>Fix 503 sections, keep only live URLs in sitemaps, return 404 for fake URLs and 301 for wrong slugs, and send a real lastmod for new articles.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">21–27 DEC · SPRINT WEEK 2</span>
-                        <h3>Make Fixtures Crawlable</h3>
-                        <p>Server-render fixtures with real match links, limit the match sitemap to priority leagues, and keep old /_nuxt/ files after each deploy.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">28 DEC – 17 JAN · SEO</span>
-                        <h3>QA and Resubmit</h3>
-                        <p>Compare raw and rendered HTML on production, resubmit clean sitemaps, request indexing for core pages and re-inspect 30 sample URLs.</p>
-                    </article>
-
-                    <article class="technical-card">
-                        <span class="technical-number">JAN – MAR · SEO & EDITORIAL</span>
-                        <h3>Content Pilot and Backlog</h3>
-                        <p>Pilot Premier League content in the CMS, then expand hubs with signals. Match page depth and mobile Core Web Vitals wait for the next dev sprint.</p>
-                    </article>
+                    <div>
+                        <p class="foxscore-section-intro">With only two weeks of developer time, the sprint takes only fixes that block crawling or indexing. SEO and editorial work runs alongside, and the rest goes to the backlog.</p>
+                        <ul class="foxscore-points">
+                            <li><strong>Week 1:</strong> fix 503 sections, clean sitemaps, 404 for fake URLs, real lastmod.</li>
+                            <li><strong>Week 2:</strong> server-render fixtures with real match links and keep old /_nuxt/ files.</li>
+                            <li><strong>After release:</strong> QA raw and rendered HTML, resubmit sitemaps, inspect 30 sample URLs.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <ol class="foxscore-gates">
-                    <li><span>G0 · 17 Jan</span>18 of 30 sample URLs indexed</li>
-                    <li><span>G1 · 14 Feb</span>21 of 30 indexed, hub impressions</li>
-                    <li><span>G2 · 31 Mar</span>Q2 investment decision</li>
-                </ol>
-
-                <p class="dashboard-data-note">Plan as of 15 Dec 2026. Gates are targets, not achieved results.</p>
+                <p class="dashboard-data-note">Plan as of 15 Dec 2026. The gates (18/30 URLs indexed by 17 Jan, 21/30 by 14 Feb, Q2 decision on 31 Mar) are targets, not achieved results.</p>
 
             </section>
 
@@ -668,6 +609,26 @@
 
     </main>
 
+
+    <dialog class="foxscore-lightbox" id="foxscoreLightbox" aria-labelledby="foxscoreLightboxTitle">
+        <div class="foxscore-lightbox-bar">
+            <div>
+                <h2 id="foxscoreLightboxTitle"></h2>
+                <p id="foxscoreLightboxText"></p>
+            </div>
+            <div class="foxscore-lightbox-actions">
+                <a href="#" target="_blank" rel="noopener noreferrer" data-lightbox-open>Open in new tab</a>
+                <button type="button" data-lightbox-close aria-label="Close">Close</button>
+            </div>
+        </div>
+        <div class="foxscore-lightbox-stage">
+            <button type="button" class="foxscore-lightbox-nav" data-lightbox-prev aria-label="Previous">‹</button>
+            <img id="foxscoreLightboxImage" alt="">
+            <iframe id="foxscoreLightboxFrame" title="PDF" hidden></iframe>
+            <button type="button" class="foxscore-lightbox-nav" data-lightbox-next aria-label="Next">›</button>
+        </div>
+        <div class="foxscore-lightbox-count" id="foxscoreLightboxCount"></div>
+    </dialog>
 
     <!-- FOOTER -->
     <footer class="dashboard-footer">
@@ -730,22 +691,80 @@
 
         if (foxscoreNavLinks.length) setFoxscoreActiveLink(foxscoreNavLinks[0]);
 
-        const automationPdfDialog = document.getElementById("automationPdfDialog");
-        const automationPdfTrigger = document.querySelector("[data-pdf-dialog-trigger]");
-        const closePdfDialog = document.querySelector("[data-close-pdf-dialog]");
+        const lightbox = document.getElementById("foxscoreLightbox");
+        const lbImage = document.getElementById("foxscoreLightboxImage");
+        const lbFrame = document.getElementById("foxscoreLightboxFrame");
+        const lbTitle = document.getElementById("foxscoreLightboxTitle");
+        const lbText = document.getElementById("foxscoreLightboxText");
+        const lbCount = document.getElementById("foxscoreLightboxCount");
+        const lbOpen = lightbox.querySelector("[data-lightbox-open]");
+        const lbItems = [...document.querySelectorAll("#evidence [data-lightbox]")];
+        const lbTriggers = [...document.querySelectorAll("[data-lightbox]")];
+        let lbIndex = 0;
+        let lbLast = null;
 
-        automationPdfTrigger?.addEventListener("click", event => {
-            if (!automationPdfDialog) return;
-            event.preventDefault();
-            automationPdfDialog.showModal();
+        const isVietnamese = () => document.documentElement.dataset.locale === "vi";
+        const lbSource = el => (isVietnamese() && el.dataset.srcVi) || el.dataset.src;
+
+        function lbRender() {
+            const el = lbItems[lbIndex];
+            const title = el.querySelector("h3, .foxscore-trigger-title");
+            const text = el.querySelector("p, .foxscore-trigger-text");
+            lbTitle.textContent = title ? title.textContent.trim() : "";
+            lbText.textContent = text ? text.textContent.trim() : "";
+            lbCount.textContent = `${lbIndex + 1} / ${lbItems.length}`;
+            if (el.dataset.pdf) {
+                lbImage.hidden = true;
+                lbFrame.hidden = false;
+                lbFrame.src = el.dataset.pdf;
+                lbOpen.href = el.dataset.pdf;
+            } else {
+                lbFrame.hidden = true;
+                lbFrame.removeAttribute("src");
+                lbImage.hidden = false;
+                lbImage.src = lbSource(el);
+                lbImage.alt = lbTitle.textContent;
+                lbOpen.href = lbImage.src;
+            }
+        }
+
+        function lbShow(step) {
+            lbIndex = (lbIndex + step + lbItems.length) % lbItems.length;
+            lbRender();
+        }
+
+        lbTriggers.forEach(el => el.addEventListener("click", () => {
+            let index = lbItems.indexOf(el);
+            if (index < 0) index = lbItems.findIndex(item => item.dataset.src === el.dataset.src);
+            lbIndex = Math.max(index, 0);
+            lbLast = el;
+            lbRender();
+            lightbox.showModal();
+        }));
+
+        lightbox.querySelector("[data-lightbox-close]").addEventListener("click", () => lightbox.close());
+        lightbox.querySelector("[data-lightbox-prev]").addEventListener("click", () => lbShow(-1));
+        lightbox.querySelector("[data-lightbox-next]").addEventListener("click", () => lbShow(1));
+        lightbox.addEventListener("click", event => { if (event.target === lightbox) lightbox.close(); });
+        lightbox.addEventListener("close", () => { lbFrame.removeAttribute("src"); lbLast?.focus(); });
+        lightbox.addEventListener("keydown", event => {
+            if (event.key === "ArrowLeft") lbShow(-1);
+            if (event.key === "ArrowRight") lbShow(1);
         });
 
-        closePdfDialog?.addEventListener("click", () => {
-            automationPdfDialog?.close();
-        });
+        document.querySelectorAll("[data-filter]").forEach(button => button.addEventListener("click", () => {
+            const type = button.dataset.filter;
+            document.querySelectorAll("[data-filter]").forEach(item => item.classList.toggle("is-active", item === button));
+            document.querySelectorAll("#evidence .foxscore-thumb").forEach(thumb => {
+                thumb.hidden = type !== "all" && thumb.dataset.type !== type;
+            });
+        }));
 
-        automationPdfDialog?.addEventListener("click", event => {
-            if (event.target === automationPdfDialog) automationPdfDialog.close();
+        document.addEventListener("portfolio:languagechange", () => {
+            document.querySelectorAll("img[data-src-en]").forEach(img => {
+                img.src = isVietnamese() ? img.dataset.srcVi : img.dataset.srcEn;
+            });
+            if (lightbox.open) lbRender();
         });
     </script>
     <script src="../js/back-to-top.js"></script>
