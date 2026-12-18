@@ -40,9 +40,10 @@
                 <a href="#overview">Overview</a>
                 <a href="#seo-performance">Performance</a>
                 <a href="#technical-seo">Technical SEO</a>
+                <a href="#nuxt-indexing">Nuxt Indexing</a>
                 <a href="#evidence">Evidence</a>
                 <a href="#case-study">Case Study</a>
-                <a href="#migration-recovery">Recovery</a>
+                <a href="#reindex-plan">Roadmap</a>
                 <a href="https://foxscore.com/"
                    target="_blank"
                    rel="noopener noreferrer">
@@ -372,6 +373,68 @@
             </section>
 
 
+            <!-- WHY NUXT IS HARD TO INDEX -->
+            <section class="dashboard-section" id="nuxt-indexing">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <span class="dashboard-label">JAVASCRIPT SEO</span>
+                        <h2>Why the Nuxt Site Is Hard to Index</h2>
+                    </div>
+
+                    <span class="dashboard-source">
+                        Audit · 10–12 Dec 2026
+                    </span>
+                </div>
+
+                <p class="foxscore-section-intro">Google reads the server HTML first and renders JavaScript later, sometimes days later. On foxscore.com, much of what matters only appears after JavaScript runs.</p>
+
+                <div class="dashboard-technical-grid">
+                    <article class="technical-card">
+                        <span class="technical-number">01 / CLIENT-ONLY DATA</span>
+                        <h3>Content and Links Appear Only After JavaScript</h3>
+                        <p>The fixtures page sent loading skeletons and zero match links, match rows used click handlers instead of real links, and news pages server-rendered “Article does not exist”.</p>
+                    </article>
+
+                    <article class="technical-card">
+                        <span class="technical-number">02 / HYDRATION</span>
+                        <h3>Hydration Rewrites SEO Signals</h3>
+                        <p>A saved language could override the URL during hydration and change html lang, the title and the canonical. Hydration mismatches also made the match H1 unreliable.</p>
+                    </article>
+
+                    <article class="technical-card">
+                        <span class="technical-number">03 / BUILD ASSETS</span>
+                        <h3>Old /_nuxt/ Files Deleted on Every Deploy</h3>
+                        <p>JavaScript took 56% of Googlebot crawl requests, and 201 of 377 crawl 404s were old /_nuxt/ chunks, so cached HTML could render blank.</p>
+                    </article>
+
+                    <article class="technical-card">
+                        <span class="technical-number">04 / ROUTING</span>
+                        <h3>Any URL Returns 200</h3>
+                        <p>Invented slugs and IDs returned 200 with a self-referencing canonical, creating soft 404s, while real missing pages used a meta refresh.</p>
+                    </article>
+                </div>
+
+                <div class="foxscore-code-compare">
+                    <figure>
+                        <figcaption>Before · server HTML of the basketball fixtures page</figcaption>
+                        <pre data-no-translate><code>&lt;div class="skeleton"&gt;&lt;/div&gt; × 175
+&lt;div class="match-row" @click="go(id)"&gt;
+  Knicks vs Heat
+&lt;/div&gt;</code></pre>
+                    </figure>
+                    <figure>
+                        <figcaption>Planned fix · server-rendered NuxtLink</figcaption>
+                        <pre data-no-translate><code>&lt;h1&gt;Lịch thi đấu bóng rổ hôm nay&lt;/h1&gt;
+&lt;a href="/bong-ro/new-york-knicks-vs-miami-heat/…"&gt;
+  07:30 · New York Knicks vs Miami Heat
+&lt;/a&gt;</code></pre>
+                    </figure>
+                </div>
+
+            </section>
+
+
             <!-- PROJECT EVIDENCE -->
             <section class="dashboard-section" id="evidence">
 
@@ -433,6 +496,33 @@
                         <p>Research and outline, AI-assisted drafting, human review and publishing. Click to view the full presentation.</p>
                     </a>
 
+                </div>
+
+                <div class="dashboard-section-heading foxscore-subheading">
+                    <div>
+                        <span class="dashboard-label">OUTPUTS</span>
+                        <h2>What I Built for the Team</h2>
+                    </div>
+                </div>
+
+                <div class="dashboard-technical-grid foxscore-three-grid">
+                    <article class="technical-card">
+                        <span class="technical-number">01 / MONITORING</span>
+                        <h3>Daily Technical SEO Dashboard</h3>
+                        <p>Tracks 22 checks from a daily crawl report and flags new issues, regressions and P0 items getting worse, with Search Console and PageSpeed verification.</p>
+                    </article>
+
+                    <article class="technical-card">
+                        <span class="technical-number">02 / ACCEPTANCE</span>
+                        <h3>Dev Fix Acceptance Report</h3>
+                        <p>Re-tested 30 SEO tasks on production: 8 passed, 6 partly fixed, 8 failed. Turned the gaps into 12 tickets, each with expected HTML and a curl check.</p>
+                    </article>
+
+                    <article class="technical-card">
+                        <span class="technical-number">03 / PLANNING</span>
+                        <h3>Re-index Plan in Excel</h3>
+                        <p>Groups issues by root cause into hotfix or release work, with a weekly Gantt chart and decision gates the IT team can follow.</p>
+                    </article>
                 </div>
 
                 <dialog class="pdf-viewer-dialog" id="automationPdfDialog" aria-labelledby="automationPdfTitle">
@@ -514,43 +604,55 @@
             </section>
 
 
-            <!-- MIGRATION RECOVERY PRIORITIES -->
-            <section class="dashboard-section" id="migration-recovery">
+            <!-- RE-INDEX ROADMAP -->
+            <section class="dashboard-section" id="reindex-plan">
 
                 <div class="dashboard-section-heading">
                     <div>
-                        <span class="dashboard-label">MIGRATION RECOVERY</span>
-                        <h2>Recovery Priorities</h2>
+                        <span class="dashboard-label">RE-INDEX PLAN</span>
+                        <h2>Recovery Roadmap · Dec 2026 – Mar 2027</h2>
                     </div>
+
+                    <span class="dashboard-source">
+                        One 2-week dev sprint · 14–27 Dec
+                    </span>
                 </div>
+
+                <p class="foxscore-section-intro">With only two weeks of developer time, the sprint takes only fixes that block crawling or indexing. SEO and editorial work runs alongside, and the rest goes to the backlog.</p>
 
                 <div class="dashboard-technical-grid">
                     <article class="technical-card">
-                        <span class="technical-number">01 / REDIRECTS</span>
-                        <h3>Map Old URLs to Their New Destinations</h3>
-                        <p>Match URLs from m.foxscore.com to the corresponding foxscore.com pages and validate permanent redirects.</p>
+                        <span class="technical-number">12–20 DEC · SPRINT WEEK 1</span>
+                        <h3>Unblock Crawling</h3>
+                        <p>Fix 503 sections, keep only live URLs in sitemaps, return 404 for fake URLs and 301 for wrong slugs, and send a real lastmod for new articles.</p>
                     </article>
 
                     <article class="technical-card">
-                        <span class="technical-number">02 / CANONICALS</span>
-                        <h3>Align Canonical Signals</h3>
-                        <p>Check that canonical tags point to the preferred live URL and agree with redirects and sitemap entries.</p>
+                        <span class="technical-number">21–27 DEC · SPRINT WEEK 2</span>
+                        <h3>Make Fixtures Crawlable</h3>
+                        <p>Server-render fixtures with real match links, limit the match sitemap to priority leagues, and keep old /_nuxt/ files after each deploy.</p>
                     </article>
 
                     <article class="technical-card">
-                        <span class="technical-number">03 / SSR</span>
-                        <h3>Validate Rendered Pages</h3>
-                        <p>Confirm that important page content, metadata and crawlable links are present in the server-rendered and rendered HTML.</p>
+                        <span class="technical-number">28 DEC – 17 JAN · SEO</span>
+                        <h3>QA and Resubmit</h3>
+                        <p>Compare raw and rendered HTML on production, resubmit clean sitemaps, request indexing for core pages and re-inspect 30 sample URLs.</p>
                     </article>
 
                     <article class="technical-card">
-                        <span class="technical-number">04 / 404s & SITEMAP</span>
-                        <h3>Repair Links and Resubmit Clean URLs</h3>
-                        <p>Fix internal links to 404 pages, then check that the sitemap lists only preferred, indexable URLs that return successfully.</p>
+                        <span class="technical-number">JAN – MAR · SEO & EDITORIAL</span>
+                        <h3>Content Pilot and Backlog</h3>
+                        <p>Pilot Premier League content in the CMS, then expand hubs with signals. Match page depth and mobile Core Web Vitals wait for the next dev sprint.</p>
                     </article>
                 </div>
 
-                <p class="dashboard-data-note">These are validation priorities; completion and index recovery have not yet been verified.</p>
+                <ol class="foxscore-gates">
+                    <li><span>G0 · 17 Jan</span>18 of 30 sample URLs indexed</li>
+                    <li><span>G1 · 14 Feb</span>21 of 30 indexed, hub impressions</li>
+                    <li><span>G2 · 31 Mar</span>Q2 investment decision</li>
+                </ol>
+
+                <p class="dashboard-data-note">Plan as of 15 Dec 2026. Gates are targets, not achieved results.</p>
 
             </section>
 
