@@ -2178,3 +2178,17 @@ body > footer:not(.dashboard-footer) p {
     object-fit: contain;
     background: #fff;
 }
+
+.foxscore-kpi-context {
+    max-width: 860px;
+    margin: 14px 0 0;
+    padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    background: var(--bg-card);
+    font-size: 13px;
+}
+
+.foxscore-kpi-context strong {
+    color: var(--text-primary);
+}
